@@ -1,0 +1,9 @@
+{
+  "appId": "com.sevor.app",
+  "appName": "sevor",
+  "webDir": "web",
+  "server": {
+    "url": "https://m3ak.onrender.com",
+    "cleartext": false
+  }
+}

@@ -1,0 +1,15 @@
+# لا ترفع الاعتمادات والـ builds
+node_modules/
+**/build/
+**/.gradle/
+android/app/build/
+android/build/
+android/.cxx/
+android/.gradle/
+.gradle/
+# ملفات بيئة IDE
+.idea/
+.vscode/
+*.iml
+# نظام
+.DS_Store
